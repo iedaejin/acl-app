@@ -1,0 +1,10 @@
+metric,age_group,n_Pre,n_+1,n_+2,n_+3
+Vel_Max,<25,16,28,17,14
+Vel_Max,25-30,30,32,21,12
+Vel_Max,>30,11,13,6,1
+Dist_Total_90,<25,16,28,17,14
+Dist_Total_90,25-30,30,32,21,12
+Dist_Total_90,>30,11,13,6,1
+Dist_Sprint_90,<25,16,28,17,14
+Dist_Sprint_90,25-30,30,32,21,12
+Dist_Sprint_90,>30,11,13,6,1
